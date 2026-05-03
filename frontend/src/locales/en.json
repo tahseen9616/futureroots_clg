@@ -1,0 +1,31 @@
+{
+  "hero": {
+    "badge": "Revolutionizing Rural Education",
+    "title1": "Empowering Rural",
+    "desc": "Bridge the gap between potential and opportunity. Access world-class mentorship, interactive courses, and a thriving community from anywhere.",
+    "cta_start": "Start Learning Now",
+    "cta_book": "Book a call"
+  },
+  "nav": {
+    "dashboard": "DASHBOARD",
+    "login": "Login",
+    "logout": "LOG OUT"
+  },
+  "how_it_works": {
+    "title": "How FutureRoots Transforms Your Learning",
+    "step1_title": "Register & Explore",
+    "step1_desc": "Join our community and browse through a curated selection of courses tailored for your specific class level.",
+    "step2_title": "Learn with Mentors",
+    "step2_desc": "Engage with expert mentors, download study materials, and use our AI companion, Sathi, to resolve doubts instantly.",
+    "step3_title": "Track & Achieve",
+    "step3_desc": "Complete assessments, monitor your rank on the leaderboard, and earn certificates as you master new skills."
+  },
+  "impact": {
+    "title": "Our Real-Time Impact",
+    "subtitle": "Scaling education across boundaries with technology and passion.",
+    "students": "Active Students",
+    "mentors": "Expert Mentors",
+    "centers": "Village Centers",
+    "hours": "Learning Hours"
+  }
+}
